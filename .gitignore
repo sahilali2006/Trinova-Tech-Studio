@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Next.js production and development builds
+/.next/
+/.next-dev/
+/out/
+/build/
+/dist/
+.turbo/
+
+# Environment variables and local credentials
+.env*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local deployment settings
+.vercel/
+.netlify/
+
+# Test reports, logs and caches
+coverage/
+playwright-report/
+test-results/
+*.log
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
